@@ -1,0 +1,6 @@
+bin/jsoncpp_test
+bin/jsontestrunner_exe
+CMakeFiles/3.28.3/CMakeDetermineCompilerABI_CXX.bin
+CMakeFiles/3.28.3/CompilerIdCXX/a.out
+CMakeFiles/CheckTypeSize/LCONV_SIZE.bin
+lib/libjsoncpp.so.1.9.8
